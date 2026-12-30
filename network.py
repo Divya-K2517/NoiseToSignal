@@ -1,9 +1,9 @@
-import sys
+# import sys
 import numpy as np
-import nnfs
-from nnfs.datasets import spiral_data
-import matplotlib
-from keras.datasets import fashion_mnist
+# import nnfs
+# from nnfs.datasets import spiral_data
+# import matplotlib
+# from keras.datasets import fashion_mnist
 
 #this file is representing one layer of 3 neurons
 
