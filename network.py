@@ -7,7 +7,7 @@ import numpy as np
 
 #this file is representing one layer of 3 neurons
 
-np.random.seed(0)
+# np.random.seed(0)
 
 #2 hidden layers
 class Layer_Dense:
